@@ -1,0 +1,88 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:orientation="horizontal"
+    android:padding="16dp"
+    android:gravity="center">
+
+    <LinearLayout
+        android:layout_width="355dp"
+        android:layout_height="703dp"
+        android:orientation="vertical">
+
+        <TextView
+            android:id="@+id/txtMensaje"
+            android:layout_width="402dp"
+            android:layout_height="114dp"
+            android:padding="18sp"
+            android:text="Hola bienvenido"
+            android:textColor="@android:color/black"
+            android:textSize="24sp" />
+
+        <EditText
+            android:id="@+id/edtNumb1"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:ems="10"
+            android:hint="Inserte el primer número"
+            android:paddingBottom="10dp"
+            android:inputType="number" />
+
+        <EditText
+            android:id="@+id/edtNumb2"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:ems="10"
+            android:hint="Inserte el segundo número"
+            android:inputType="number" />
+
+        <LinearLayout
+            android:layout_width="wrap_content"
+            android:layout_height="187dp"
+            android:orientation="horizontal">
+
+            <Button
+                android:id="@+id/btnSumar"
+                android:layout_width="75dp"
+                android:layout_height="wrap_content"
+                android:text="Sumar" />
+
+            <Button
+                android:id="@+id/btnRestar"
+                android:layout_width="80dp"
+                android:layout_height="wrap_content"
+                android:text="Restar" />
+
+            <Button
+                android:id="@+id/btnMultiplicar"
+                android:layout_width="120dp"
+                android:layout_height="wrap_content"
+                android:text="multiplicar" />
+
+            <Button
+                android:id="@+id/btnDividir"
+                android:layout_width="75dp"
+                android:layout_height="wrap_content"
+                android:text="Dividir" />
+
+        </LinearLayout>
+
+        <EditText
+            android:id="@+id/edtSearch"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:ems="10"
+            android:hint="Busque algun termino"
+            android:paddingBottom="10dp"
+            android:inputType="text" />
+
+        <Button
+            android:id="@+id/btnSearch"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:text="Buscar" />
+
+
+    </LinearLayout>
+</LinearLayout>
